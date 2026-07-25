@@ -1,0 +1,127 @@
+.top{
+    height:40px;
+    width:250px;
+    font-size:30px;
+    color:white;
+    position:relative;
+    left:750px;
+    font-family: Quicksand;
+    border:2px solid black;
+    border-radius: 5px;
+    box-shadow: 2px 4px 10px white;
+}
+
+.top:hover{
+    box-shadow:  2px 4px 15px white;
+}
+body{
+    background: url("bg2.png");
+    height:100vh;
+}
+h4{
+    color:white;
+    text-align: center;
+    height: auto;
+    width:auto;
+}
+
+
+/* .card1 .card2 .card3 .card4 {
+    height: 400px;
+    width: 400px;
+    border:2px solid black;
+    display: inline-block;
+    margin:10px;
+    border-radius: 5px;
+    box-shadow: 2px 4px 10px black;
+    position: relative;
+    top:100px
+
+
+} */
+
+.card1{
+    height: 400px;
+    width: 400px;
+    border:2px solid black;
+    display: inline-block;
+    margin:10px;
+    border-radius: 5px;
+    box-shadow: 2px 4px 10px black;
+    position: relative;
+    top:100px;
+    transition: top 0.7s ease-in-out 0.7s;
+}
+.card2{
+    height: 400px;
+    width: 400px;
+    border:2px solid black;
+    display: inline-block;
+    margin:10px;
+    border-radius: 5px;
+    box-shadow: 2px 4px 10px black;
+    position: relative;
+    top:100px;
+    transition: top 0.7s ease-in-out 0.7s;
+}
+.card3{
+    height: 400px;
+    width: 400px;
+    border:2px solid black;
+    display: inline-block;
+    margin:10px;
+    border-radius: 5px;
+    box-shadow: 2px 4px 10px black;
+    position: relative;
+    top:100px;
+    transition: top 0.7s ease-in-out 0.7s;
+}
+.card4{
+    height: 400px;
+    width: 400px;
+    border:2px solid black;
+    display: inline-block;
+    margin:10px;
+    border-radius: 5px;
+    box-shadow: 2px 4px 10px black;
+    position: relative;
+    top:100px;
+    transition: top 0.7s ease-in-out 0.7s; 
+}
+
+.desc{
+    color:white;
+    padding: 0 2px 0 2px;
+}
+
+
+img{
+    height:280px;
+    width: 400px;
+    border-radius: 5px 5px 0 0 ;
+    margin: 0 auto;
+}
+.card1:hover{
+    top:200px;
+    box-shadow: 2px 4px 15px goldenrod;
+
+}
+
+
+
+.card2:hover{
+    top:200px;
+    box-shadow: 2px 4px 15px goldenrod;
+
+}
+
+.card3:hover{
+    top:200px;
+    box-shadow: 2px 4px 15px goldenrod;
+
+}
+.card4:hover{
+    top:200px;
+    box-shadow: 2px 4px 15px goldenrod;
+
+}
